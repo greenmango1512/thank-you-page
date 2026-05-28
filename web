@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You Page</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    background:#fff;
+    padding:30px 20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:60px;
+    color:#3fa63f;
+    margin-bottom:15px;
+}
+
+h1{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    text-decoration:none;
+    padding:18px;
+    border-radius:18px;
+    margin-bottom:15px;
+    color:#000;
+    background:#fff;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-2px);
+}
+
+.card-left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    text-align:left;
+}
+
+.icon{
+    font-size:35px;
+}
+
+.google{
+    color:#4285F4;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#f58529,#feda77,#dd2a7b,#8134af,#515bd4);
+    color:white;
+}
+
+.instagram .icon,
+.instagram .arrow,
+.instagram .card-text{
+    color:white;
+}
+
+.maps{
+    color:#34A853;
+}
+
+.menu{
+    background:#111;
+    color:white;
+}
+
+.menu .card-text,
+.menu .arrow{
+    color:white;
+}
+
+.card-title{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.card-subtitle{
+    font-size:14px;
+    color:#666;
+}
+
+.instagram .card-subtitle{
+    color:white;
+    opacity:.9;
+}
+
+.menu .card-subtitle{
+    color:#ddd;
+}
+
+.arrow{
+    font-size:20px;
+    color:#777;
+}
+
+.thankyou{
+    margin-top:20px;
+    color:#4CAF50;
+    font-size:32px;
+    font-family:cursive;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <i class="fa-solid fa-leaf"></i>
+    </div>
+
+    <h1>THANK YOU FOR VISITING!</h1>
+
+    <p class="subtitle">
+        We appreciate your support.<br>
+        Choose an option below:
+    </p>
+
+    <a href="https://www.google.com/search?sca_esv=f1d8e49cd60897ca&rlz=1CDGOYI_enUS1075US1075&hl=en-US&sxsrf=ANbL-n6KlaTcMpIt0dnm43LUUJQBf0xCZg:1779999654388&q=attitude+organics+reviews&uds=ALYpb_kW4BVmgcLGNaJJI2aSwP7F6ya99V1YOCSvD2JAIPTBizPDHDUHXk0Znn_X0hODe39Y-LWqBFrf8WgwwiA9IB35Sd6whmntOVxhpBZL7LS-YNRlGRj0jC23r9od6jK2yGrhYZWC-UryxYTR0HxKDuEI6gBGVvcWbRiWn-bpxcgJ4h6-LYRuS5I02qAnFbVrS9Q9hfAsGx3PTZp3dn9tVhfpD_FhMHbAE-3ki2lE5lyl47EHBnK6CxdpvgZ0kDzmG3byDeQaEevWQqaexPk2VNHtLchXqhy3sdGaPI2qz2OCjclB_v6tCkM8qlFMu4emxvcts-BTAm6EAjrUOrZdRGQ0NMM_Vt2anO_MA35MpsTJmooWcdKw88FWU3rJvDN_3hYK_r4z&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOWpEyhyWTbSVuBNRYUcV2vdCzRAuEzEiNUBltbTkHVsm83QCVwSfUyIP6VFE2tuw8fJ5utg6zYjJg9vPXxibJjzPEEYN3ndNkY2f46uojaz_Rqc20Q%3D%3D&sa=X&ved=2ahUKEwjEnOa459yUAxXXnWoFHZoQO0kQk8gLegQIGhAB&ictx=1&biw=402&bih=684&dpr=3" class="card">
+        <div class="card-left">
+            <i class="fa-brands fa-google icon google"></i>
+            <div class="card-text">
+                <div class="card-title">LEAVE A GOOGLE REVIEW</div>
+                <div class="card-subtitle">Help us grow!</div>
+            </div>
+        </div>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://www.instagram.com/attitudeorganics__okc?igsh=OTUzMHF0NDd1OHdo" class="card instagram">
+        <div class="card-left">
+            <i class="fa-brands fa-instagram icon"></i>
+            <div class="card-text">
+                <div class="card-title">FOLLOW US ON INSTAGRAM</div>
+                <div class="card-subtitle">@yourbusiness</div>
+            </div>
+        </div>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://maps.app.goo.gl/KXh74ds94XCZtwwX9?g_st=ic" class="card">
+        <div class="card-left">
+            <i class="fa-solid fa-location-dot icon maps"></i>
+            <div class="card-text">
+                <div class="card-title">CHECK IN</div>
+                <div class="card-subtitle">on Google Maps</div>
+            </div>
+        </div>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+<!--
+    <a href="#" class="card menu">
+        <div class="card-left">
+            <i class="fa-solid fa-leaf icon"></i>
+            <div class="card-text">
+                <div class="card-title">VIEW MENU</div>
+                <div class="card-subtitle">See our products</div>
+            </div>
+        </div>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+-->
+
+    <div class="thankyou">
+        Thank You! 💚
+    </div>
+
+</div>
+
+</body>
+</html>
